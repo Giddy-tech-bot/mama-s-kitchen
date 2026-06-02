@@ -2,6 +2,9 @@
   "name": "mama-s-kitchen",
   "version": "1.0.0",
   "description": "Mama's Kitchen Project",
+  "engines": {
+    "node": ">=18 <=20"
+  },
   "scripts": {
     "start": "ng serve",
     "build": "ng build",
